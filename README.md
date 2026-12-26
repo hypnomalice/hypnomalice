@@ -27,12 +27,11 @@ Clean-room MIT C11 hardware libraries built for real PlayStation Vita hardware (
 
 | Project | Target | Description |
 | --- | --- | --- |
-| **[melee-vitagxm](https://github.com/hypnomalice/melee-vitagxm)** | GameCube → PS Vita | Native port of *Super Smash Bros. Melee* (NTSC-U 1.02) on `VitaGXM` (bring your own disc) |
+| **[melee-vitagxm](https://github.com/hypnomalice/melee-vitagxm)** | GameCube → PS Vita | Fork of the Native port of *Super Smash Bros. Melee* (NTSC-U 1.02) on `VitaGXM` (bring your own disc) |
 | **[Super-Vita-Ball-2](https://github.com/hypnomalice/Super-Vita-Ball-2)** | GameCube → PS Vita | Unofficial native port of *Super Monkey Ball 2* (requires legal disc dump) |
 | **[Pokemon-Channel-Vita](https://github.com/hypnomalice/Pokemon-Channel-Vita)** | GameCube → PS Vita | Static recompilation port of *Pokémon Channel* (`GPAE01`) |
 | **[Project-VITAnum](https://github.com/hypnomalice/Project-VITAnum)** | Nintendo DS → PS Vita | Native static decompilation of *Pokémon Platinum* with modernized controls |
 | **[Vitlyss](https://github.com/hypnomalice/Vitlyss)** | PC (Unity) → PS Vita | Porting toolkit, Vita `CGPROGRAM` shaders, offline shims, and Unity 2018.2 pipeline for *ATLYSS* |
-| **[PSVitaAlive](https://github.com/hypnomalice/PSVitaAlive)** | PS Vita Homebrew | Fork of the open homebrew store for PlayStation Vita |
 
 ---
 
