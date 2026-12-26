@@ -27,6 +27,8 @@ Clean-room MIT C11 hardware libraries built for real PlayStation Vita hardware (
 
 | Project | Target | Description |
 | --- | --- | --- |
+| **[Drakengard-VITA](https://github.com/hypnomalice/Drakengard-VITA)** | PS2 → PS Vita | WIP native static recompilation port of *Drakengard* (`SLUS-20732`) on `VitaGXM`/`VitaGS`/`VitaAudio`/`VitaInput`/`VitaMedia` (bring your own disc) |
+| **[PS2Recomp-Vita](https://github.com/hypnomalice/PS2Recomp-Vita)** | PS2 → PS Vita | `PS2Recomp` runtime fork with native PS Vita backends (`VitaGXM`, `VitaGS`, `VitaAudio`, `VitaInput`, `VitaMedia`) |
 | **[melee-vitagxm](https://github.com/hypnomalice/melee-vitagxm)** | GameCube → PS Vita | Fork of the Native port of *Super Smash Bros. Melee* (NTSC-U 1.02) on `VitaGXM` (bring your own disc) |
 | **[Super-Vita-Ball-2](https://github.com/hypnomalice/Super-Vita-Ball-2)** | GameCube → PS Vita | Unofficial native port of *Super Monkey Ball 2* (requires legal disc dump) |
 | **[Pokemon-Channel-Vita](https://github.com/hypnomalice/Pokemon-Channel-Vita)** | GameCube → PS Vita | Static recompilation port of *Pokémon Channel* (`GPAE01`) |
