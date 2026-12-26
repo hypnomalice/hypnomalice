@@ -14,7 +14,7 @@ Clean-room MIT C11 hardware libraries built for real PlayStation Vita hardware (
 | Library | Release | Focus | Notes |
 | --- | --- | --- | --- |
 | **[VitaGXM](https://github.com/hypnomalice/VitaGXM)** | [`v1.5.1`](https://github.com/hypnomalice/VitaGXM/releases/tag/v1.5.1) | Native `SceGxm` 3D graphics | Available in [`vitasdk/packages`](https://github.com/vitasdk/packages) (`vdpm`) |
-| **[VitaGX](https://github.com/hypnomalice/VitaGX)** | [`v1.1.0`](https://github.com/hypnomalice/VitaGX/releases/tag/v1.1.0) | GameCube / Wii GX translation | Built on `VitaGXM`, specialized TEV shader banks |
+| **[VitaGCX](https://github.com/hypnomalice/VitaGCX)** | [`v1.1.0`](https://github.com/hypnomalice/VitaGCX/releases/tag/v1.1.0) | GameCube / Wii GX translation | Built on `VitaGXM`, specialized TEV shader banks |
 | **[VitaGS](https://github.com/hypnomalice/VitaGS)** | [`v1.0.0`](https://github.com/hypnomalice/VitaGS/releases/tag/v1.0.0) | PS2 GS / GIF / VIF / VU1 translation | Built on `VitaGXM`, NEON CLUT & offscreen RTT |
 | **[VitaInput](https://github.com/hypnomalice/VitaInput)** | [`v1.0.0`](https://github.com/hypnomalice/VitaInput/releases/tag/v1.0.0) | Controls, stick curves & gyro | `SceCtrl` `ANALOG_WIDE`, `SceMotion`, touch zones, INI profiles |
 | **[VitaAudio](https://github.com/hypnomalice/VitaAudio)** | [`v1.0.0`](https://github.com/hypnomalice/VitaAudio/releases/tag/v1.0.0) | Low-latency ARM NEON mixer | Core-2 `SceAudioOut`, GC DSP-ADPCM, PS2 VAG |
