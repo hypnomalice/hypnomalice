@@ -36,7 +36,6 @@ Clean-room MIT C11 hardware libraries built for real PlayStation Vita hardware (
 | **[Super-Vita-Ball-2](https://github.com/hypnomalice/Super-Vita-Ball-2)** | GameCube → PS Vita | Unofficial native port of *Super Monkey Ball 2* (requires legal disc dump) |
 | **[Pokemon-Channel-Vita](https://github.com/hypnomalice/Pokemon-Channel-Vita)** | GameCube → PS Vita | Static recompilation port of *Pokémon Channel* (`GPAE01`) |
 | **[Project-VITAnum](https://github.com/hypnomalice/Project-VITAnum)** | Nintendo DS → PS Vita | Native static decompilation of *Pokémon Platinum* with modernized controls |
-| **[Vitlyss](https://github.com/hypnomalice/Vitlyss)** | PC (Unity) → PS Vita | Porting toolkit, Vita `CGPROGRAM` shaders, offline shims, and Unity 2018.2 pipeline for *ATLYSS* |
 
 ---
 
