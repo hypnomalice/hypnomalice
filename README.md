@@ -1,3 +1,7 @@
+### [Join the Discord](https://discord.gg/T9Z3qurQu4)
+
+---
+
 ### Quick Filters
 
 Browse repositories by group:
