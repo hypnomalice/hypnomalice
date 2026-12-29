@@ -21,6 +21,7 @@ Browse repositories by group:
 | **[melee-vitagxm](https://github.com/hypnomalice/melee-vitagxm)** | GameCube → PS Vita | Fork of the Native port of *Super Smash Bros. Melee* (NTSC-U 1.02) on `VitaGXM` (bring your own disc) |
 | **[Super-Vita-Ball-2](https://github.com/hypnomalice/Super-Vita-Ball-2)** | GameCube → PS Vita | Unofficial native port of *Super Monkey Ball 2* (requires legal disc dump) |
 | **[Pokemon-Channel-Vita](https://github.com/hypnomalice/Pokemon-Channel-Vita)** | GameCube → PS Vita | Static recompilation port of *Pokémon Channel* (`GPAE01`) |
+| **[BillyHatcher--QilinRecomp](https://github.com/hypnomalice/BillyHatcher--QilinRecomp)** | GameCube → PS Vita | Static recompilation port of *Billy Hatcher and the Giant Egg* on `VitaPPC`/`VitaGCX`/`VitaGXM`/`VitaGCM`/`VitaAudio` (bring your own disc) |
 | **[Project-VITAnum](https://github.com/hypnomalice/Project-VITAnum)** | Nintendo DS → PS Vita | Native static decompilation of *Pokémon Platinum* with modernized controls |
 
 ---
