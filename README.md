@@ -1,4 +1,5 @@
 ### [Join the Discord](https://discord.gg/T9Z3qurQu4)
+Also I don't take donations.
 
 ---
 
