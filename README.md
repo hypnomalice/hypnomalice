@@ -18,5 +18,5 @@ I'm sofi, I make vita ports, vita libraries, and vita tooling
 
 oh and also I help on [reskate](https://github.com/Dingo-Shenanigans/ReSkate) ig
 
-
+PS. If you're working on a DS port for the vita, and you have a 2-screen swap setup, your port sucks and I hate you
 ---
